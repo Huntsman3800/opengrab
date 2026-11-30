@@ -24,7 +24,8 @@
     "test:naming": "node scripts/build.mjs chrome && node tests/e2e/naming.mjs",
     "test:firefox": "node scripts/build.mjs firefox --test && node tests/e2e/firefox.mjs",
     "test:sites": "node scripts/build.mjs chrome && node tests/e2e/sites.mjs",
-    "lint:firefox": "node scripts/build.mjs firefox && web-ext lint --source-dir dist/firefox"
+    "lint:firefox": "node scripts/build.mjs firefox && web-ext lint --source-dir dist/firefox",
+    "sign:firefox": "node scripts/build.mjs firefox && node scripts/sign-firefox.mjs"
   },
   "devDependencies": {
     "@ffmpeg/core": "^0.12.10",

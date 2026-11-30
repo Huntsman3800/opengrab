@@ -124,7 +124,7 @@ rules/rules.json  remotely-updated site rules and YouTube client settings
 
 1. Set `GITHUB_REPO` in [`src/lib/config.js`](src/lib/config.js) to `<owner>/<repo>` — this enables remote rule updates and points the Report / Help translate links at your repository.
 2. `npm run package`, then attach both files to a GitHub release.
-3. Firefox: sign the `.xpi` as an *unlisted* (self-distributed) add-on at [addons.mozilla.org](https://addons.mozilla.org/developers/) (free) so release Firefox can install it, or submit it as a listed add-on.
+3. Firefox: `npm run sign:firefox` gets the build signed by Mozilla as a self-distributed (*unlisted*) add-on, so regular Firefox can install it; attach `dist/opengrab-firefox-<v>-signed.xpi` to the release. It needs free API credentials from [addons.mozilla.org](https://addons.mozilla.org/developers/addon/api/key/) (asked for with the typing hidden, never saved). Each signed version number can only be used once.
 4. Edge: optionally submit to [Edge Add-ons](https://partner.microsoft.com/dashboard/microsoftedge/).
 
 ## License
