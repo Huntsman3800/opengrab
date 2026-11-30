@@ -1,0 +1,85 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "OpenGrab",
+  "version": "1.0.0",
+  "description": "__MSG_extDescription__",
+  "default_locale": "en",
+  "homepage_url": "https://github.com/",
+  "icons": {
+    "16": "icons/active-16.png",
+    "32": "icons/active-32.png",
+    "48": "icons/active-48.png",
+    "128": "icons/active-128.png"
+  },
+  "action": {
+    "default_title": "OpenGrab",
+    "default_popup": "ui/popup.html",
+    "default_icon": {
+      "16": "icons/idle-16.png",
+      "32": "icons/idle-32.png",
+      "48": "icons/idle-48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/hub.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/main.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content/content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "permissions": [
+    "webRequest",
+    "declarativeNetRequestWithHostAccess",
+    "downloads",
+    "downloads.open",
+    "storage",
+    "unlimitedStorage",
+    "tabs",
+    "webNavigation",
+    "contextMenus",
+    "notifications",
+    "offscreen",
+    "scripting",
+    "alarms",
+    "browsingData",
+    "sidePanel",
+    "clipboardWrite"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "side_panel": {
+    "default_path": "ui/popup.html?mode=sidebar"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Up", "mac": "Ctrl+Shift+Up" },
+      "description": "__MSG_cmdOpenPanel__"
+    },
+    "default-action": {
+      "suggested_key": { "default": "Alt+Down", "mac": "Ctrl+Shift+Down" },
+      "description": "__MSG_cmdDefaultAction__"
+    }
+  },
+  "options_ui": {
+    "page": "pages/options.html",
+    "open_in_tab": true
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "web_accessible_resources": [],
+  "incognito": "spanning",
+  "minimum_chrome_version": "116"
+}

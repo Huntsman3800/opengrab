@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGrab help</title>
+  <link rel="icon" href="../icons/active-32.png">
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page">
+    <h1><img src="../icons/logo.svg" alt=""><span data-i18n="helpTitle">OpenGrab help</span></h1>
+    <nav class="toc">
+      <a href="#novideo" data-i18n="helpNoVideo">No video detected?</a>
+      <a href="#notplaying" data-i18n="helpNotPlaying">Video not playing?</a>
+      <a href="#shortcuts" data-i18n="helpShortcuts">Shortcuts</a>
+      <a href="#privacy" data-i18n="helpPrivacy">Privacy</a>
+    </nav>
+
+    <h2 id="novideo" data-i18n="helpNoVideo">No video detected?</h2>
+    <div class="card" style="padding:8px 18px">
+      <ol class="tips">
+        <li data-i18n="tip1">Start playing the video. Many sites only load the media once playback starts.</li>
+        <li data-i18n="tip2">Reload the page with the panel closed, then press play again. Media loaded before OpenGrab was installed or updated isn't seen.</li>
+        <li data-i18n="tip3">Try a different quality in the site's player, or skip ahead a few seconds.</li>
+        <li data-i18n="tip4">If the video is inside an embedded player, open the player on its own page (right-click the video → open frame/video in a new tab).</li>
+        <li data-i18n="tip5">Streaming services that use DRM (Netflix, Disney+, Spotify, …) can't be downloaded — that's by design.</li>
+      </ol>
+      <div id="tab-actions" class="help-actions">
+        <button class="btn" id="force" data-i18n="forceDetection">Force detection</button>
+        <button class="btn" id="report" data-i18n="reportMissing">Report missing media</button>
+      </div>
+      <p class="muted" id="tabinfo"></p>
+    </div>
+
+    <h2 id="diagnostics" data-i18n="helpDiagnostics">Something not working?</h2>
+    <div class="card doc">
+      <p data-i18n="helpDiagnosticsText">The diagnostic log shows what OpenGrab tried and why it failed. Reproduce the problem, then copy the log into your report. Cookies, tokens and signatures are masked.</p>
+      <div class="help-actions"><button class="btn" id="openlog" data-i18n="openLog">Open diagnostic log</button></div>
+    </div>
+
+    <h2 id="notplaying" data-i18n="helpNotPlaying">Video not playing?</h2>
+    <div class="card" style="padding:8px 18px">
+      <ul class="tips">
+        <li data-i18n="np1">Try VLC media player (free, plays nearly everything): videolan.org.</li>
+        <li data-i18n="np2">MKV files and VP9/AV1/Opus codecs aren't supported by every built-in player. Turn off "Download as MKV" and pick an H.264 (MP4) quality for the widest compatibility.</li>
+        <li data-i18n="np3">If a file was saved as .ts or without audio, conversion failed. The original stream is kept so nothing is lost — VLC can play it.</li>
+        <li data-i18n="np4">Live recordings can start with a few seconds of black frames until the first keyframe.</li>
+      </ul>
+    </div>
+
+    <h2 id="shortcuts" data-i18n="helpShortcuts">Shortcuts</h2>
+    <div class="card" style="padding:12px 18px">
+      <p><span class="kbd" id="k1">Alt+↓</span> — <span data-i18n="scDefaultLong">download the best media on the current page</span></p>
+      <p><span class="kbd" id="k2">Alt+↑</span> — <span data-i18n="scPanelLong">open the OpenGrab panel</span></p>
+      <p class="muted" id="k3"></p>
+    </div>
+
+    <h2 id="privacy" data-i18n="helpPrivacy">Privacy</h2>
+    <div class="card" style="padding:12px 18px">
+      <p data-i18n="privacy1">OpenGrab has no tracking and collects no browsing data. Downloads happen entirely in your browser.</p>
+      <p data-i18n="privacy2">Download history is off by default and, when on, stays on this computer.</p>
+      <p data-i18n="privacy3">The only automatic network request OpenGrab makes on its own is fetching updated site rules from its GitHub repository. Problem reports open a pre-filled GitHub issue that you review before sending.</p>
+    </div>
+  </div>
+  <script type="module" src="help.js"></script>
+</body>
+</html>

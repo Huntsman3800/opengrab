@@ -1,0 +1,38 @@
+{
+  "name": "opengrab",
+  "version": "1.0.0",
+  "description": "Free, open-source video & audio downloader browser extension for Chrome, Edge and Firefox.",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "homepage": "https://github.com/Huntsman3800/opengrab#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Huntsman3800/opengrab.git"
+  },
+  "bugs": "https://github.com/Huntsman3800/opengrab/issues",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:chrome": "node scripts/build.mjs chrome",
+    "build:firefox": "node scripts/build.mjs firefox",
+    "package": "node scripts/build.mjs --zip",
+    "i18n": "node scripts/extract-i18n.mjs",
+    "icons": "node scripts/icons.mjs",
+    "test": "node --test tests/unit/",
+    "fixtures": "node tests/fixtures/gen.mjs",
+    "test:e2e": "node scripts/build.mjs chrome && node tests/e2e/run.mjs",
+    "test:naming": "node scripts/build.mjs chrome && node tests/e2e/naming.mjs",
+    "test:firefox": "node scripts/build.mjs firefox --test && node tests/e2e/firefox.mjs",
+    "test:sites": "node scripts/build.mjs chrome && node tests/e2e/sites.mjs",
+    "lint:firefox": "node scripts/build.mjs firefox && web-ext lint --source-dir dist/firefox"
+  },
+  "devDependencies": {
+    "@ffmpeg/core": "^0.12.10",
+    "playwright": "^1.65.1",
+    "web-ext": "^10.8.0",
+    "youtubei.js": "^18.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

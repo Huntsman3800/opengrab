@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.tools/
+tests/fixtures/media/
+tests/e2e/popup.png
+*.tmp.mjs
+.DS_Store
+Thumbs.db
+
+# Planning notes (not part of the project)
+feature-list.md
+tests/e2e/screens/

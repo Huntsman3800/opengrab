@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGrab</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="../icons/logo.svg" alt=""><span>OpenGrab</span></div>
+    <nav class="tools">
+      <button class="icon-btn" id="btn-novideo" title="No video?" data-i18n-title="btnNoVideo"><i data-icon="novideo"></i></button>
+      <button class="icon-btn" id="btn-history" title="Download history" data-i18n-title="btnHistory"><i data-icon="history"></i></button>
+      <button class="icon-btn" id="btn-folder" title="Show download folder" data-i18n-title="btnFolder"><i data-icon="folder"></i></button>
+      <button class="icon-btn" id="btn-clear" title="Clear completed downloads" data-i18n-title="btnClear"><i data-icon="clear"></i></button>
+      <button class="icon-btn" id="btn-panel" title="Switch between popup and sidebar" data-i18n-title="btnPanel"><i data-icon="sidebar"></i></button>
+      <button class="icon-btn" id="btn-translate" title="Help translate" data-i18n-title="btnTranslate"><i data-icon="translate"></i></button>
+      <button class="icon-btn" id="btn-help" title="Help" data-i18n-title="btnHelp"><i data-icon="help"></i></button>
+      <button class="icon-btn" id="btn-settings" title="Settings" data-i18n-title="btnSettings"><i data-icon="settings"></i></button>
+    </nav>
+  </header>
+
+  <div id="notices" class="notices"></div>
+
+  <main>
+    <section id="sec-media">
+      <div id="media-list" class="list"></div>
+      <div id="empty" class="empty hidden">
+        <img src="../icons/logo-idle.svg" alt="">
+        <p data-i18n="emptyTitle">No media detected on this page yet.</p>
+        <p class="muted" data-i18n="emptyHint">Start playing the video — OpenGrab detects media as the page loads it.</p>
+        <button class="btn" id="empty-novideo"><i data-icon="novideo"></i><span data-i18n="btnNoVideo">No video?</span></button>
+      </div>
+    </section>
+
+    <section id="sec-active" class="hidden">
+      <h2 data-i18n="secDownloading">Downloading</h2>
+      <div id="active-list" class="list"></div>
+    </section>
+
+    <section id="sec-done" class="hidden">
+      <h2><span data-i18n="secComplete">Complete</span></h2>
+      <div id="done-list" class="list"></div>
+    </section>
+  </main>
+
+  <div id="menu" class="menu hidden" role="menu"></div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

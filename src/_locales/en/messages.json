@@ -1,0 +1,833 @@
+{
+  "extName": {
+    "message": "OpenGrab — Video Downloader"
+  },
+  "extDescription": {
+    "message": "Free and open-source: download videos and audio from almost any website, including HLS and DASH streams."
+  },
+  "cmdOpenPanel": {
+    "message": "Open the OpenGrab panel"
+  },
+  "cmdDefaultAction": {
+    "message": "Download the best media on this page"
+  },
+  "menuNoMedia": {
+    "message": "No media detected"
+  },
+  "downloadFailed": {
+    "message": "Download failed"
+  },
+  "noMediaHere": {
+    "message": "No media detected on this page"
+  },
+  "notifDone": {
+    "message": "Download complete"
+  },
+  "aboutText": {
+    "message": "Free and open-source (GPL-3.0). No tracking, no accounts, no premium tier."
+  },
+  "add": {
+    "message": "Add"
+  },
+  "addLanguage": {
+    "message": "Add language"
+  },
+  "addedToQueue": {
+    "message": "Download started"
+  },
+  "alreadyQueued": {
+    "message": "This item is already being downloaded."
+  },
+  "alwaysAudio": {
+    "message": "Always audio only for this website"
+  },
+  "alwaysCopy": {
+    "message": "Always copy URL"
+  },
+  "alwaysDownloadAs": {
+    "message": "Always Download As…"
+  },
+  "alwaysFor": {
+    "message": "Always on $1"
+  },
+  "alwaysMkv": {
+    "message": "Always download as MKV"
+  },
+  "analyzing": {
+    "message": "Analyzing…"
+  },
+  "btnClear": {
+    "message": "Clear completed downloads"
+  },
+  "btnFolder": {
+    "message": "Show download folder"
+  },
+  "btnHelp": {
+    "message": "Help"
+  },
+  "btnHistory": {
+    "message": "Download history"
+  },
+  "btnNoVideo": {
+    "message": "No video?"
+  },
+  "btnPanel": {
+    "message": "Switch between popup and sidebar"
+  },
+  "btnSettings": {
+    "message": "Settings"
+  },
+  "btnTranslate": {
+    "message": "Help translate"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "chooseLanguage": {
+    "message": "Choose a language…"
+  },
+  "clear": {
+    "message": "Clear"
+  },
+  "clearHistory": {
+    "message": "Clear history"
+  },
+  "confirmClearHistory": {
+    "message": "Delete the whole download history? Downloaded files are kept."
+  },
+  "confirmDelete": {
+    "message": "Delete this file from your computer?"
+  },
+  "confirmDeleteHistory": {
+    "message": "Also delete the file from your computer?"
+  },
+  "confirmForce": {
+    "message": "Force detection reloads \"$1\" and clears its cookies and cached data.\n\nYou may be signed out of that site."
+  },
+  "confirmReportUrl": {
+    "message": "Include the page address in the report?\n\n$1\n\nYou can still edit the report before submitting it on GitHub."
+  },
+  "confirmReset": {
+    "message": "Reset all settings to their defaults?"
+  },
+  "copied": {
+    "message": "URL copied to clipboard"
+  },
+  "copiedJson": {
+    "message": "Copied"
+  },
+  "copyFailed": {
+    "message": "Could not copy"
+  },
+  "copyUrl": {
+    "message": "Copy URL"
+  },
+  "dAudio": {
+    "message": "Audio tracks"
+  },
+  "dClient": {
+    "message": "YouTube client"
+  },
+  "dDuration": {
+    "message": "Duration"
+  },
+  "dFrame": {
+    "message": "Frame"
+  },
+  "dHeaders": {
+    "message": "Request headers replayed"
+  },
+  "dLive": {
+    "message": "Live"
+  },
+  "dManifest": {
+    "message": "Manifest URL"
+  },
+  "dMime": {
+    "message": "Content type"
+  },
+  "dPage": {
+    "message": "Page"
+  },
+  "dSize": {
+    "message": "Size"
+  },
+  "dStatus": {
+    "message": "Status"
+  },
+  "dSubs": {
+    "message": "Subtitles"
+  },
+  "dTitle": {
+    "message": "Title"
+  },
+  "dType": {
+    "message": "Type"
+  },
+  "dUrl": {
+    "message": "URL"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "deleteEntry": {
+    "message": "Delete"
+  },
+  "deleteFile": {
+    "message": "Delete file"
+  },
+  "deleteFileToo": {
+    "message": "Delete file too"
+  },
+  "details": {
+    "message": "Details"
+  },
+  "detailsCopy": {
+    "message": "Copy JSON"
+  },
+  "detailsMissing": {
+    "message": "This item is no longer available. It may have been cleared when the page navigated."
+  },
+  "detailsRaw": {
+    "message": "Raw data"
+  },
+  "detailsTitle": {
+    "message": "Media details"
+  },
+  "detailsVariants": {
+    "message": "Formats"
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  },
+  "dismissAll": {
+    "message": "Dismiss all"
+  },
+  "dismissItem": {
+    "message": "Dismiss"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "downloadAs": {
+    "message": "Download As…"
+  },
+  "downloadAudio": {
+    "message": "Download Audio"
+  },
+  "downloadAudioVideo": {
+    "message": "Download Audio & Video"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "emptyHint": {
+    "message": "Start playing the video — OpenGrab detects media as the page loads it."
+  },
+  "emptyTitle": {
+    "message": "No media detected on this page yet."
+  },
+  "fileMissing": {
+    "message": "The file was moved or deleted."
+  },
+  "forceDetection": {
+    "message": "Force detection"
+  },
+  "forceDone": {
+    "message": "Page reloaded. Start the video again."
+  },
+  "hasSubtitles": {
+    "message": "Subtitles available"
+  },
+  "helpDiagnostics": {
+    "message": "Something not working?"
+  },
+  "helpDiagnosticsText": {
+    "message": "The diagnostic log shows what OpenGrab tried and why it failed. Reproduce the problem, then copy the log into your report. Cookies, tokens and signatures are masked."
+  },
+  "helpForTab": {
+    "message": "These buttons act on: $1"
+  },
+  "helpNoTab": {
+    "message": "Open this page from the OpenGrab panel on the page with the video to use these buttons."
+  },
+  "helpNoVideo": {
+    "message": "No video detected?"
+  },
+  "helpNotPlaying": {
+    "message": "Video not playing?"
+  },
+  "helpPrivacy": {
+    "message": "Privacy"
+  },
+  "helpShortcuts": {
+    "message": "Shortcuts"
+  },
+  "helpTitle": {
+    "message": "OpenGrab help"
+  },
+  "historyCleared": {
+    "message": "History cleared"
+  },
+  "historyEmpty": {
+    "message": "Nothing here yet."
+  },
+  "historyEnable": {
+    "message": "Turn on"
+  },
+  "historyMore": {
+    "message": "Showing $1 of $2 — turn on \"Show all\" to see everything."
+  },
+  "historyOff": {
+    "message": "History is turned off. Downloads aren't being recorded."
+  },
+  "historySearch": {
+    "message": "Search titles, files and sites"
+  },
+  "historyShowAll": {
+    "message": "Show all"
+  },
+  "historyTitle": {
+    "message": "Download history"
+  },
+  "includeUrl": {
+    "message": "Include address"
+  },
+  "keepFile": {
+    "message": "Keep file"
+  },
+  "live": {
+    "message": "LIVE"
+  },
+  "logAllAreas": {
+    "message": "All areas"
+  },
+  "logClear": {
+    "message": "Clear"
+  },
+  "logClearConfirm": {
+    "message": "Clear the diagnostic log?"
+  },
+  "logCopied": {
+    "message": "Log copied"
+  },
+  "logCopy": {
+    "message": "Copy log"
+  },
+  "logDetailed": {
+    "message": "Detailed logging"
+  },
+  "logDetails": {
+    "message": "Details"
+  },
+  "logEmpty": {
+    "message": "Nothing logged yet."
+  },
+  "logHowTo": {
+    "message": "To report a problem: reproduce it (for example press \"Retry detection\" in the OpenGrab panel), then press \"Copy log\" and paste it into your report."
+  },
+  "logIntro": {
+    "message": "What OpenGrab tried, step by step: detection, YouTube clients, link checks and download errors. Cookies, sign-in headers, signatures, tokens and your IP address inside links are masked. The log is kept in memory only and is cleared when the browser closes."
+  },
+  "logLevelAll": {
+    "message": "All entries"
+  },
+  "logLevelError": {
+    "message": "Errors only"
+  },
+  "logLevelInfo": {
+    "message": "Info and up"
+  },
+  "logLevelWarn": {
+    "message": "Warnings and errors"
+  },
+  "logLive": {
+    "message": "Auto-refresh"
+  },
+  "logSave": {
+    "message": "Save as .txt"
+  },
+  "logSearch": {
+    "message": "Search the log"
+  },
+  "logTitle": {
+    "message": "Diagnostic log"
+  },
+  "moreActions": {
+    "message": "More actions"
+  },
+  "moveDown": {
+    "message": "Move down"
+  },
+  "moveUp": {
+    "message": "Move up"
+  },
+  "no": {
+    "message": "No"
+  },
+  "noticeAskWhere": {
+    "message": "Your browser is set to ask where to save each file. Turn that off in the browser's download settings for one-click downloads."
+  },
+  "noticeDrm": {
+    "message": "This page uses DRM-protected playback ($1). Protected videos cannot be downloaded."
+  },
+  "noticeRestricted": {
+    "message": "OpenGrab cannot run on this page. Open a website with a video."
+  },
+  "np1": {
+    "message": "Try VLC media player (free, plays nearly everything): videolan.org."
+  },
+  "np2": {
+    "message": "MKV files and VP9/AV1/Opus codecs aren't supported by every built-in player. Turn off \"Download as MKV\" and pick an H.264 (MP4) quality for the widest compatibility."
+  },
+  "np3": {
+    "message": "If a file was saved as .ts or without audio, conversion failed. The original stream is kept so nothing is lost — VLC can play it."
+  },
+  "np4": {
+    "message": "Live recordings can start with a few seconds of black frames until the first keyframe."
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "open": {
+    "message": "Play / open"
+  },
+  "openBtn": {
+    "message": "Open"
+  },
+  "openLog": {
+    "message": "Open diagnostic log"
+  },
+  "openSource": {
+    "message": "Open source tab"
+  },
+  "optAudioLangs": {
+    "message": "Preferred audio tracks"
+  },
+  "optChangeDir": {
+    "message": "Change browser download folder"
+  },
+  "optChangeDirFx": {
+    "message": "In Firefox: Settings → General → Files and Applications → Downloads."
+  },
+  "optConcurrent": {
+    "message": "Maximum simultaneous downloads"
+  },
+  "optContext": {
+    "message": "Access commands from the right-click menu"
+  },
+  "optDebugLog": {
+    "message": "Detailed logging"
+  },
+  "optDebugLogHint": {
+    "message": "Also records every detected stream and other routine steps. Turn on while reproducing a problem."
+  },
+  "optHistory": {
+    "message": "Keep a download history"
+  },
+  "optHistoryDays": {
+    "message": "Forget history after (days)"
+  },
+  "optHistoryDaysHint": {
+    "message": "0 keeps it forever."
+  },
+  "optHistoryHint": {
+    "message": "Stored only on this computer. Never sent anywhere."
+  },
+  "optLangsHint": {
+    "message": "The first language available in the video is used."
+  },
+  "optLog": {
+    "message": "Diagnostic log"
+  },
+  "optLogHint": {
+    "message": "Step-by-step record of detection, YouTube clients and download errors. Secrets are masked; nothing leaves your computer unless you copy it."
+  },
+  "optMkv": {
+    "message": "Download as MKV when possible"
+  },
+  "optMkvHint": {
+    "message": "MKV keeps every stream (including VP9/Opus and subtitles) without conversion. Otherwise MP4 is used."
+  },
+  "optNotify": {
+    "message": "Show a notification when a download is complete"
+  },
+  "optNotifyPrivate": {
+    "message": "Show notifications for private-window downloads"
+  },
+  "optOrigAudio": {
+    "message": "Prefer original audio"
+  },
+  "optOrigAudioHint": {
+    "message": "When a video has dubbed tracks, pick the original language."
+  },
+  "optPanel": {
+    "message": "Panel position"
+  },
+  "optPanelChrome": {
+    "message": "Sidebar uses the browser's side panel."
+  },
+  "optPanelFx": {
+    "message": "Sidebar uses Firefox's native sidebar."
+  },
+  "optPreview": {
+    "message": "Media preview"
+  },
+  "optPrivate": {
+    "message": "Allow OpenGrab in private windows"
+  },
+  "optPrivateChrome": {
+    "message": "Turn on \"Allow in Incognito\" on the extension's details page."
+  },
+  "optPrivateFx": {
+    "message": "Firefox: Add-ons and themes → OpenGrab → \"Run in Private Windows\"."
+  },
+  "optQuality": {
+    "message": "Preferred video quality"
+  },
+  "optReload": {
+    "message": "Reload add-on"
+  },
+  "optReset": {
+    "message": "Reset settings"
+  },
+  "optResetHint": {
+    "message": "Restores every setting, including Smart Naming rules, to its default."
+  },
+  "optRules": {
+    "message": "Update site rules now"
+  },
+  "optRulesHint": {
+    "message": "Site rules and YouTube settings update automatically twice a day."
+  },
+  "optRulesOff": {
+    "message": "Remote updates are not configured in this build."
+  },
+  "optShortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "optShowCompleted": {
+    "message": "Show completed downloads in the panel"
+  },
+  "optSize": {
+    "message": "Window size"
+  },
+  "optSmartHint": {
+    "message": "Rules for file names and per-site folders."
+  },
+  "optSorting": {
+    "message": "Media sorting"
+  },
+  "optSubLangs": {
+    "message": "Preferred subtitle languages"
+  },
+  "optSubLangsHint": {
+    "message": "Every listed language that is available gets embedded, in this order."
+  },
+  "optSubdir": {
+    "message": "Download subfolder"
+  },
+  "optSubdirHint": {
+    "message": "Created inside your browser's download folder. Leave empty to save directly there."
+  },
+  "optSubs": {
+    "message": "Include subtitles"
+  },
+  "optSubsHint": {
+    "message": "Embeds subtitles in the video file when the site provides them."
+  },
+  "optText": {
+    "message": "Text size"
+  },
+  "optTheme": {
+    "message": "Theme"
+  },
+  "optThrottle": {
+    "message": "Throttle YouTube"
+  },
+  "optThrottleHint": {
+    "message": "Download one YouTube video at a time, which lowers the chance of being rate-limited."
+  },
+  "pnPopup": {
+    "message": "Popup"
+  },
+  "pnSidebar": {
+    "message": "Sidebar"
+  },
+  "privacy1": {
+    "message": "OpenGrab has no tracking and collects no browsing data. Downloads happen entirely in your browser."
+  },
+  "privacy2": {
+    "message": "Download history is off by default and, when on, stays on this computer."
+  },
+  "privacy3": {
+    "message": "The only automatic network request OpenGrab makes on its own is fetching updated site rules from its GitHub repository. Problem reports open a pre-filled GitHub issue that you review before sending."
+  },
+  "pvImage": {
+    "message": "Image"
+  },
+  "pvOff": {
+    "message": "Disabled"
+  },
+  "pvVideo": {
+    "message": "Short video"
+  },
+  "qHighest": {
+    "message": "Highest"
+  },
+  "quality": {
+    "message": "Quality"
+  },
+  "record": {
+    "message": "Record"
+  },
+  "recordingStarted": {
+    "message": "Recording started"
+  },
+  "reload": {
+    "message": "Reload"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "removeFromList": {
+    "message": "Remove from list"
+  },
+  "rename": {
+    "message": "Rename"
+  },
+  "report": {
+    "message": "Report a problem"
+  },
+  "reportMissing": {
+    "message": "Report missing media"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "retryDetection": {
+    "message": "Retry detection"
+  },
+  "retryFromSource": {
+    "message": "Open the source page (to download it again)"
+  },
+  "rulesNotUpdated": {
+    "message": "Not updated"
+  },
+  "rulesUpdated": {
+    "message": "Site rules updated"
+  },
+  "scChange": {
+    "message": "Change shortcuts at chrome://extensions/shortcuts (edge://extensions/shortcuts in Edge)."
+  },
+  "scChangeFx": {
+    "message": "Change shortcuts in Firefox: Add-ons and themes → ⚙ → Manage Extension Shortcuts."
+  },
+  "scDefault": {
+    "message": "download the best media"
+  },
+  "scDefaultLong": {
+    "message": "download the best media on the current page"
+  },
+  "scPanel": {
+    "message": "open the panel"
+  },
+  "scPanelLong": {
+    "message": "open the OpenGrab panel"
+  },
+  "secAbout": {
+    "message": "About"
+  },
+  "secAppearance": {
+    "message": "Appearance"
+  },
+  "secBehavior": {
+    "message": "Behavior"
+  },
+  "secComplete": {
+    "message": "Complete"
+  },
+  "secControls": {
+    "message": "Controls"
+  },
+  "secDiagnostics": {
+    "message": "Diagnostics"
+  },
+  "secDownloading": {
+    "message": "Downloading"
+  },
+  "secDownloads": {
+    "message": "Downloads"
+  },
+  "secHistory": {
+    "message": "History"
+  },
+  "secLanguages": {
+    "message": "Audio & subtitles"
+  },
+  "secPrivate": {
+    "message": "Private browsing"
+  },
+  "settingsReset": {
+    "message": "Settings reset"
+  },
+  "settingsTitle": {
+    "message": "OpenGrab settings"
+  },
+  "showInFolder": {
+    "message": "Show in folder"
+  },
+  "siteOnly": {
+    "message": "Site name only"
+  },
+  "smartNaming": {
+    "message": "Smart Naming…"
+  },
+  "snConfirmReset": {
+    "message": "Replace your rules with the default configuration?"
+  },
+  "snDoc1": {
+    "message": "Rules are written in TOML. The [default] table applies everywhere; each [[rule]] applies to one site and the first matching rule wins (top to bottom)."
+  },
+  "snDocDir": {
+    "message": "Subfolder for this site, inside the general download subfolder."
+  },
+  "snDocForce": {
+    "message": "true = use the page's <title> instead of its og:title."
+  },
+  "snDocMax": {
+    "message": "Maximum file name length in characters (default 64)."
+  },
+  "snDocReplace": {
+    "message": "List of [regex, replacement] pairs applied to the name. Capture groups work: $1, $2…"
+  },
+  "snDocSelector": {
+    "message": "CSS selector whose text becomes %selector (e.g. a channel name)."
+  },
+  "snDocTemplate": {
+    "message": "File name format. Variables: %title, %hostname, %selector, %quality, %date."
+  },
+  "snDocTitle": {
+    "message": "How it works"
+  },
+  "snDocUrl": {
+    "message": "Site to match: a domain (subdomains included), part of a URL, or /regex/."
+  },
+  "snDocs": {
+    "message": "Documentation"
+  },
+  "snInvalid": {
+    "message": "Not saved"
+  },
+  "snReset": {
+    "message": "Reset"
+  },
+  "snSampleTitle": {
+    "message": "My video title"
+  },
+  "snTest": {
+    "message": "Try it:"
+  },
+  "snTestTitle": {
+    "message": "Video title"
+  },
+  "snTitle": {
+    "message": "Smart Naming"
+  },
+  "snValid": {
+    "message": "Valid & saved"
+  },
+  "sortNewest": {
+    "message": "Newest first"
+  },
+  "sortOldest": {
+    "message": "Oldest first"
+  },
+  "sortSmart": {
+    "message": "Smart"
+  },
+  "stCancelled": {
+    "message": "Cancelled"
+  },
+  "stFailed": {
+    "message": "Download failed"
+  },
+  "stFinalizing": {
+    "message": "Finalizing"
+  },
+  "stQueued": {
+    "message": "Queued"
+  },
+  "stRecording": {
+    "message": "Recording"
+  },
+  "stSaving": {
+    "message": "Saving…"
+  },
+  "stStarting": {
+    "message": "Starting…"
+  },
+  "stopRecording": {
+    "message": "Stop and save"
+  },
+  "stopSave": {
+    "message": "Stop and save what was downloaded"
+  },
+  "szBig": {
+    "message": "Big"
+  },
+  "szMedium": {
+    "message": "Medium"
+  },
+  "szSmall": {
+    "message": "Small"
+  },
+  "thDark": {
+    "message": "Dark"
+  },
+  "thLight": {
+    "message": "Light"
+  },
+  "thSystem": {
+    "message": "System"
+  },
+  "tip1": {
+    "message": "Start playing the video. Many sites only load the media once playback starts."
+  },
+  "tip2": {
+    "message": "Reload the page with the panel closed, then press play again. Media loaded before OpenGrab was installed or updated isn't seen."
+  },
+  "tip3": {
+    "message": "Try a different quality in the site's player, or skip ahead a few seconds."
+  },
+  "tip4": {
+    "message": "If the video is inside an embedded player, open the player on its own page (right-click the video → open frame/video in a new tab)."
+  },
+  "tip5": {
+    "message": "Streaming services that use DRM (Netflix, Disney+, Spotify, …) can't be downloaded — that's by design."
+  },
+  "txDefault": {
+    "message": "Default"
+  },
+  "txLarge": {
+    "message": "Large"
+  },
+  "txXLarge": {
+    "message": "Very large"
+  },
+  "untitled": {
+    "message": "Untitled"
+  },
+  "update": {
+    "message": "Update"
+  },
+  "viewLog": {
+    "message": "View log"
+  },
+  "yes": {
+    "message": "Yes"
+  }
+}

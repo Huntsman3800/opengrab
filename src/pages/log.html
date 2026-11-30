@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGrab diagnostic log</title>
+  <link rel="icon" href="../icons/active-32.png">
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page wide">
+    <h1><img src="../icons/logo.svg" alt=""><span data-i18n="logTitle">Diagnostic log</span></h1>
+    <p class="muted" data-i18n="logIntro">What OpenGrab tried, step by step: detection, YouTube clients, link checks and download errors. Cookies, sign-in headers, signatures, tokens and your IP address inside links are masked. The log is kept in memory only and is cleared when the browser closes.</p>
+    <div class="hist-toolbar">
+      <select id="level" aria-label="Level">
+        <option value="debug" data-i18n="logLevelAll">All entries</option>
+        <option value="info" selected data-i18n="logLevelInfo">Info and up</option>
+        <option value="warn" data-i18n="logLevelWarn">Warnings and errors</option>
+        <option value="error" data-i18n="logLevelError">Errors only</option>
+      </select>
+      <select id="source" aria-label="Area"><option value="" data-i18n="logAllAreas">All areas</option></select>
+      <input type="search" id="q" placeholder="Search the log" data-i18n-placeholder="logSearch">
+    </div>
+    <div class="hist-toolbar">
+      <label class="inline"><span class="switch"><input type="checkbox" id="debug"><span></span></span><span data-i18n="logDetailed">Detailed logging</span></label>
+      <label class="inline"><span class="switch"><input type="checkbox" id="live" checked><span></span></span><span data-i18n="logLive">Auto-refresh</span></label>
+      <span class="spacer"></span>
+      <button class="btn" id="copy" data-i18n="logCopy">Copy log</button>
+      <button class="btn" id="save" data-i18n="logSave">Save as .txt</button>
+      <button class="btn danger" id="clear" data-i18n="logClear">Clear</button>
+    </div>
+    <p class="muted small" data-i18n="logHowTo">To report a problem: reproduce it (for example press "Retry detection" in the OpenGrab panel), then press "Copy log" and paste it into your report.</p>
+    <div id="list" class="log-list" role="log"></div>
+    <p id="none" class="muted hidden" data-i18n="logEmpty">Nothing logged yet.</p>
+  </div>
+  <script type="module" src="log.js"></script>
+</body>
+</html>

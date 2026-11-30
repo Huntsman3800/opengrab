@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGrab Smart Naming</title>
+  <link rel="icon" href="../icons/active-32.png">
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page">
+    <h1><img src="../icons/logo.svg" alt=""><span data-i18n="snTitle">Smart Naming</span></h1>
+    <div class="sn-bar">
+      <button class="btn" id="docs" data-i18n="snDocs">Documentation</button>
+      <button class="btn danger" id="reset" data-i18n="snReset">Reset</button>
+    </div>
+    <div id="doc" class="doc hidden">
+      <h2 data-i18n="snDocTitle">How it works</h2>
+      <p data-i18n="snDoc1">Rules are written in TOML. The [default] table applies everywhere; each [[rule]] applies to one site and the first matching rule wins (top to bottom).</p>
+      <table class="kv">
+        <tr><th><code>template</code></th><td data-i18n="snDocTemplate">File name format. Variables: %title, %hostname, %selector, %quality, %date.</td></tr>
+        <tr><th><code>max_length</code></th><td data-i18n="snDocMax">Maximum file name length in characters (default 64).</td></tr>
+        <tr><th><code>url</code></th><td data-i18n="snDocUrl">Site to match: a domain (subdomains included), part of a URL, or /regex/.</td></tr>
+        <tr><th><code>selector</code></th><td data-i18n="snDocSelector">CSS selector whose text becomes %selector (e.g. a channel name).</td></tr>
+        <tr><th><code>directory</code></th><td data-i18n="snDocDir">Subfolder for this site, inside the general download subfolder.</td></tr>
+        <tr><th><code>force_doc_title</code></th><td data-i18n="snDocForce">true = use the page's &lt;title&gt; instead of its og:title.</td></tr>
+        <tr><th><code>replace</code></th><td data-i18n="snDocReplace">List of [regex, replacement] pairs applied to the name. Capture groups work: $1, $2…</td></tr>
+      </table>
+    </div>
+    <div class="editor-wrap">
+      <pre id="hl" aria-hidden="true"></pre>
+      <textarea id="src" spellcheck="false" aria-label="Smart Naming rules (TOML)"></textarea>
+    </div>
+    <div id="status" class="sn-status"></div>
+    <div class="card" style="padding:12px 16px">
+      <label for="testurl" data-i18n="snTest">Try it:</label>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+        <input type="text" id="testurl" placeholder="https://www.example.com/watch" style="flex:1;min-width:220px">
+        <input type="text" id="testtitle" placeholder="Video title" data-i18n-placeholder="snTestTitle" style="flex:1;min-width:180px">
+      </div>
+      <div id="preview" class="preview-box"></div>
+    </div>
+  </div>
+  <script type="module" src="smartnaming.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGrab history</title>
+  <link rel="icon" href="../icons/active-32.png">
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page">
+    <h1><img src="../icons/logo.svg" alt=""><span data-i18n="historyTitle">Download history</span></h1>
+    <div id="off" class="card hidden" style="padding:14px 16px;margin-bottom:14px">
+      <span data-i18n="historyOff">History is turned off. Downloads aren't being recorded.</span>
+      <button class="btn" id="enable" style="margin-left:8px" data-i18n="historyEnable">Turn on</button>
+    </div>
+    <div class="hist-toolbar">
+      <input type="search" id="q" placeholder="Search titles, files and sites" data-i18n-placeholder="historySearch">
+      <label style="display:flex;align-items:center;gap:6px"><span class="switch"><input type="checkbox" id="all"><span></span></span><span data-i18n="historyShowAll">Show all</span></label>
+    </div>
+    <div id="list" class="hist-list"></div>
+    <p id="none" class="muted hidden" data-i18n="historyEmpty">Nothing here yet.</p>
+    <p id="moreinfo" class="muted hidden"></p>
+  </div>
+  <script type="module" src="history.js"></script>
+</body>
+</html>

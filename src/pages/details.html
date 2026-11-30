@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenGrab media details</title>
+  <link rel="icon" href="../icons/active-32.png">
+  <link rel="stylesheet" href="../ui/common.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page">
+    <h1><img src="../icons/logo.svg" alt=""><span data-i18n="detailsTitle">Media details</span></h1>
+    <p id="missing" class="muted hidden" data-i18n="detailsMissing">This item is no longer available. It may have been cleared when the page navigated.</p>
+    <table class="kv" id="kv"></table>
+    <h2 data-i18n="detailsVariants">Formats</h2>
+    <table class="kv" id="variants"></table>
+    <h2 data-i18n="detailsRaw">Raw data</h2>
+    <div class="help-actions"><button class="btn" id="copy" data-i18n="detailsCopy">Copy JSON</button></div>
+    <pre class="json" id="json"></pre>
+  </div>
+  <script type="module" src="details.js"></script>
+</body>
+</html>

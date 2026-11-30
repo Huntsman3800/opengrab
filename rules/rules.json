@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "updated": "2026-11-28",
+  "sites": [
+    { "match": ["soundcloud.com", "bandcamp.com", "music.youtube.com", "mixcloud.com", "audiomack.com"], "audioOnly": true },
+    { "match": ["facebook.com", "instagram.com", "threads.net", "threads.com", "fbcdn.net", "cdninstagram.com"], "stripQuery": ["bytestart", "byteend", "_nc_ohc", "efg"], "dedupe": true, "skipPreview": true },
+    { "match": ["tiktok.com", "tiktokcdn.com", "tiktokcdn-us.com"], "dedupe": true },
+    { "match": ["vimeo.com", "vimeocdn.com"], "dedupe": true },
+    { "match": ["twitter.com", "x.com", "twimg.com"], "dedupe": true },
+    { "match": ["reddit.com", "redd.it"], "dedupe": true, "stripQuery": true },
+    { "match": ["vk.com", "vkvideo.ru", "vk.ru", "ok.ru", "okcdn.ru", "mycdn.me"], "dedupe": true, "skipPreview": true },
+    { "match": ["bilibili.com", "bilivideo.com", "bilivideo.cn", "hdslb.com"], "dedupe": true, "skipPreview": true },
+    { "match": ["kick.com", "twitcasting.tv", "chaturbate.com", "live.mmcdn.com", "twitch.tv"], "discoveryOrder": true, "skipPreview": true },
+    { "match": ["canva.com", "osmosis.org"], "allowSmall": true },
+    { "match": ["dailymotion.com", "dmcdn.net"], "dedupe": true }
+  ],
+  "youtube": {
+    "strategies": [
+      "app",
+      "ytjs"
+    ],
+    "ytjsClients": [
+      "TV_SIMPLY",
+      "IOS",
+      "ANDROID_VR",
+      "TV",
+      "WEB_EMBEDDED"
+    ],
+    "clients": [
+      {
+        "name": "VISIONOS",
+        "id": 101,
+        "version": "1.02",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15",
+        "context": {
+          "deviceMake": "Apple",
+          "deviceModel": "RealityDevice17,1",
+          "osName": "visionOS",
+          "osVersion": "26.5.23O471",
+          "platform": "MOBILE"
+        },
+        "needsVisitorData": true
+      },
+      {
+        "name": "ANDROID_VR",
+        "id": 28,
+        "version": "1.65.10",
+        "userAgent": "com.google.android.apps.youtube.vr.oculus/1.65.10 (Linux; U; Android 12L; eureka-user Build/SQ3A.220605.009.A1) gzip",
+        "context": {
+          "deviceMake": "Oculus",
+          "deviceModel": "Quest 3",
+          "androidSdkVersion": 32,
+          "osName": "Android",
+          "osVersion": "12L"
+        },
+        "needsVisitorData": true
+      },
+      {
+        "name": "IOS",
+        "id": 5,
+        "version": "20.10.4",
+        "userAgent": "com.google.ios.youtube/20.10.4 (iPhone16,2; U; CPU iOS 18_3_2 like Mac OS X;)",
+        "context": {
+          "deviceMake": "Apple",
+          "deviceModel": "iPhone16,2",
+          "osName": "iPhone",
+          "osVersion": "18.3.2.22D82"
+        }
+      },
+      {
+        "name": "ANDROID",
+        "id": 3,
+        "version": "20.10.38",
+        "userAgent": "com.google.android.youtube/20.10.38 (Linux; U; Android 11) gzip",
+        "context": {
+          "androidSdkVersion": 30,
+          "osName": "Android",
+          "osVersion": "11"
+        }
+      }
+    ],
+    "chunkSize": 10485760
+  }
+}
