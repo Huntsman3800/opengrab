@@ -50,7 +50,7 @@ Grab the latest files from the [**Releases**](https://github.com/Huntsman3800/op
 3. Click **Load unpacked** and select the unzipped folder.
 
 **Firefox**
-- Download `opengrab-firefox-<version>.xpi` and open it in Firefox. (Release builds of Firefox only install add-ons signed by Mozilla — see *Publishing* below. For testing, use `about:debugging` → *This Firefox* → *Load Temporary Add-on…* and pick the `.xpi`.)
+- Download `opengrab-firefox-<version>.xpi` and open it in Firefox (or drag it onto a Firefox window), then click **Add**. It's signed by Mozilla, so it installs like any other add-on and stays installed. To update, install the new version's file the same way.
 
 > **Why isn't OpenGrab on the Chrome Web Store?** Google's store policy forbids extensions that download from YouTube. OpenGrab includes YouTube support, so it's distributed here instead.
 

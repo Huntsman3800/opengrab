@@ -31,34 +31,59 @@ async function nextPipedLine() {
   return (pipedLines.shift() || '').trim();
 }
 
-/** Reads one line from the terminal without showing what is typed or pasted. */
-function askHidden(question) {
-  process.stdout.write(question);
-  if (!process.stdin.isTTY) return nextPipedLine().then((v) => { process.stdout.write('\n'); return v; });
-  return new Promise((resolve) => {
-    const stdin = process.stdin;
-    let value = '';
-    stdin.setRawMode(true);
-    stdin.setEncoding('utf8');
-    const done = () => {
-      stdin.setRawMode(false);
-      stdin.removeListener('data', onData);
-      stdin.pause();
-      process.stdout.write('\n');
-      resolve(value.trim());
-    };
-    const onData = (chunk) => {
-      // Ignore bracketed-paste markers some terminals add around pasted text.
-      for (const c of chunk.replace(/\x1b\[20[01]~/g, '')) {
-        if (c === '\r' || c === '\n') return done();
-        if (c === '\u0003') { stdin.setRawMode(false); process.stdout.write('\n'); process.exit(130); } // Ctrl+C
-        if (c === '\u007f' || c === '\b') value = value.slice(0, -1);
-        else if (c >= ' ') value += c;
-      }
-    };
-    stdin.on('data', onData);
-    stdin.resume();
-  });
+/** The clipboard's text, for terminals that send Ctrl+V to the program instead of pasting. */
+function readClipboard() {
+  try {
+    if (process.platform === 'win32') return execFileSync('powershell.exe', ['-NoProfile', '-Command', 'Get-Clipboard -Raw'], { encoding: 'utf8' });
+    if (process.platform === 'darwin') return execFileSync('pbpaste', { encoding: 'utf8' });
+    return execFileSync('xclip', ['-selection', 'clipboard', '-o'], { encoding: 'utf8' });
+  } catch {
+    return '';
+  }
+}
+
+/**
+ * Reads one line from the terminal, showing a * per character instead of what is typed or
+ * pasted. Asks again if nothing was entered.
+ */
+async function askHidden(question) {
+  if (!process.stdin.isTTY) {
+    process.stdout.write(question);
+    const v = await nextPipedLine();
+    process.stdout.write('\n');
+    return v;
+  }
+  for (;;) {
+    process.stdout.write(question);
+    const value = await new Promise((resolve) => {
+      const stdin = process.stdin;
+      let v = '';
+      const add = (s) => { v += s; process.stdout.write('*'.repeat(s.length)); };
+      stdin.setRawMode(true);
+      stdin.setEncoding('utf8');
+      const done = () => {
+        stdin.setRawMode(false);
+        stdin.removeListener('data', onData);
+        stdin.pause();
+        process.stdout.write('\n');
+        resolve(v.trim());
+      };
+      const onData = (chunk) => {
+        // Ignore bracketed-paste markers some terminals add around pasted text.
+        for (const c of chunk.replace(/\x1b\[20[01]~/g, '')) {
+          if (c === '\r' || c === '\n') return done();
+          if (c === '\u0003') { stdin.setRawMode(false); process.stdout.write('\n'); process.exit(130); } // Ctrl+C
+          if (c === '\u0016') add(readClipboard().trim()); // Ctrl+V arriving as a key: paste ourselves
+          else if (c === '\u007f' || c === '\b') { if (v) { v = v.slice(0, -1); process.stdout.write('\b \b'); } }
+          else if (c >= ' ') add(c);
+        }
+      };
+      stdin.on('data', onData);
+      stdin.resume();
+    });
+    if (value) return value;
+    console.log('  Nothing was entered. Paste with Ctrl+V (or right-click), then press Enter.');
+  }
 }
 
 if (!existsSync(join(source, 'manifest.json'))) {
@@ -67,7 +92,8 @@ if (!existsSync(join(source, 'manifest.json'))) {
 }
 
 console.log(`Signing OpenGrab ${version} for Firefox (self-distributed).`);
-console.log('Credentials: https://addons.mozilla.org/developers/addon/api/key/ — nothing you type is shown.\n');
+console.log('Credentials: https://addons.mozilla.org/developers/addon/api/key/');
+console.log('Paste each one and press Enter. It shows as * and is never saved.\n');
 const apiKey = process.env.WEB_EXT_API_KEY || await askHidden('JWT issuer: ');
 const apiSecret = process.env.WEB_EXT_API_SECRET || await askHidden('JWT secret: ');
 if (!apiKey || !apiSecret) {
